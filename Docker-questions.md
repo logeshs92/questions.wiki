@@ -16,3 +16,9 @@ Both CMD and ENTRYPOINT instructions define what command gets executed when runn
 - we have used the "shell" form. This means that our command ls -l is run inside of /bin/sh -c 
 - Note that sh -c is PID 1
 - If we run in exec form the PID 1 will be directly used by ls -l
+
+
+
+**How to run multiple CMD**
+- Using supervisor we can run multiple process/application
+- Using **&&** we can run multiple CMD
