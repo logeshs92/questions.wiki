@@ -1,4 +1,5 @@
 **Difference between ENTRYPOINT and CMD**
+https://www.ctl.io/developers/blog/post/dockerfile-entrypoint-vs-cmd/
 - The ENTRYPOINT specifies a command that will always be executed when the container starts.
 - The CMD specifies arguments that will be fed to the ENTRYPOINT.
 - If you want to make an image dedicated to a specific command you will use ENTRYPOINT ["/path/dedicated_command"]
