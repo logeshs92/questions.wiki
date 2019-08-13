@@ -10,3 +10,9 @@ Both CMD and ENTRYPOINT instructions define what command gets executed when runn
 - ENTRYPOINT should be defined when using the container as an executable.
 - CMD should be used as a way of defining default arguments for an ENTRYPOINT command or for executing an ad-hoc - command in a container.
 - CMD will be overridden when running the container with alternative arguments.
+
+**For both CMD and ENTRYPOINT, there are "shell" and "exec" versions**
+- The "exec" form is the recommended form
+- we have used the "shell" form. This means that our command ls -l is run inside of /bin/sh -c 
+- Note that sh -c is PID 1
+- If we run in exec form the PID 1 will be directly used by ls -l
