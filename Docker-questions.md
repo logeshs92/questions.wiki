@@ -46,7 +46,7 @@ Both CMD and ENTRYPOINT instructions define what command gets executed when runn
 
 **Network plugins:** You can install and use third-party network plugins with Docker. These plugins are available from Docker Hub or from third-party vendors. See the vendor’s documentation for installing and using a given network plugin.
 
-What is the lifecycle of Docker Container?
+**What is the lifecycle of Docker Container?** \
 - Create a container.
 - Run the Docker container.
 - Pause the Container.
@@ -56,3 +56,6 @@ What is the lifecycle of Docker Container?
 - Restart the Container.
 - Kill the Container.
 - Destroy the Container.
+
+**What is a Docker Namespace?** \
+A namespace is one of the Linux features and an important concept of containers. Namespace adds a layer of isolation in containers. Docker provides various namespaces in order to stay portable and not affect the underlying host system. Few namespace types supported by Docker – PID, Mount, IPC, User, Network
