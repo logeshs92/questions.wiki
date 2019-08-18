@@ -46,3 +46,13 @@ Both CMD and ENTRYPOINT instructions define what command gets executed when runn
 
 **Network plugins:** You can install and use third-party network plugins with Docker. These plugins are available from Docker Hub or from third-party vendors. See the vendor’s documentation for installing and using a given network plugin.
 
+What is the lifecycle of Docker Container?
+- Create a container.
+- Run the Docker container.
+- Pause the Container.
+- Unpause the Container.
+- Start the Container.
+- Stop the Container.
+- Restart the Container.
+- Kill the Container.
+- Destroy the Container.
